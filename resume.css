@@ -1,0 +1,23 @@
+:root { --navy: #123f70; --ink: #26313b; --muted: #627181; --line: #cbd5df; --paper: #f2f5f8; --white: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 Arial, Helvetica, sans-serif; }
+a { color: var(--navy); text-underline-offset: 0.15em; }
+.resume-header { padding: 2.5rem 1rem 1.5rem; background: var(--white); text-align: center; border-bottom: 1px solid var(--line); }
+.eyebrow { color: var(--muted); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.15em; }
+.resume-header h1 { margin: 0.4rem; color: var(--navy); font-size: clamp(2.1rem, 5vw, 3.4rem); }
+.resume-header > p:not(.eyebrow) { color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem 1.1rem; margin-top: 1.5rem; }
+nav a { color: var(--navy); font-size: 0.9rem; font-weight: 700; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.resume-sheet { max-width: 920px; margin: 2rem auto; padding: clamp(1.2rem, 4vw, 3rem); background: var(--white); border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(18, 63, 112, 0.06); }
+.resume-sheet section { margin-bottom: 1.8rem; }
+.resume-sheet h2 { margin: 0 0 0.8rem; padding-bottom: 0.3rem; color: var(--navy); border-bottom: 2px solid var(--navy); font-size: 1.15rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.resume-entry { margin-bottom: 1.1rem; }
+.entry-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.entry-heading h3 { margin: 0.15rem 0; font-size: 1rem; }
+.entry-heading p { margin: 0; color: var(--muted); font-size: 0.9rem; text-align: right; }
+.role { margin: 0.15rem 0 0.35rem; font-weight: 700; }
+.resume-entry ul, .additional-list { margin: 0.35rem 0 0; padding-left: 1.25rem; }
+.resume-footer { padding: 1rem; text-align: center; }
+@media (max-width: 620px) { .entry-heading { display: block; } .entry-heading p { text-align: left; } .resume-sheet { margin: 1rem 0.5rem; } }
+@media print { body { background: white; } .resume-header nav, .resume-footer { display: none; } .resume-sheet { margin: 0 auto; border: 0; box-shadow: none; } }

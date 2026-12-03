@@ -1,0 +1,387 @@
+/* Shared editorial styling for Stitched by Ava. */
+body {
+  margin: 0;
+  padding-top: 168px;
+  background-color: #f7f5f2;
+  color: #423a35;
+  font-family: Georgia, serif;
+  line-height: 1.7;
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  padding: 20px 24px 16px;
+  background-color: #f7f5f2;
+  border-bottom: 1px solid #d8d1cb;
+  box-sizing: border-box;
+}
+
+.site-title {
+  margin: 0;
+  color: #453d38;
+  font-size: 3.2rem;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+.tagline {
+  margin: 0;
+  color: #756b64;
+  text-align: center;
+  font-style: italic;
+}
+
+.site-nav {
+  margin: 12px 0 0;
+  padding: 0;
+  text-align: center;
+}
+
+.site-nav li {
+  display: inline-block;
+  margin: 0 18px;
+}
+
+.site-nav a:link,
+.site-nav a:visited {
+  color: #6d625c;
+  font-family: Arial, sans-serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.site-nav a:hover {
+  color: #9b6870;
+  text-decoration: underline;
+}
+
+a:link { color: #765a50; }
+a:visited { color: #756274; }
+a:hover { color: #a15e69; }
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 34px 28px;
+}
+
+h2 {
+  margin: 0 0 22px;
+  color: #453d38;
+  font-size: 2.5rem;
+  font-weight: normal;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.hero {
+  margin: 18px 0 42px;
+  padding: 32px;
+  background-color: #eee8e2;
+  border: 1px solid #ded6d0;
+  overflow: hidden;
+}
+
+.hero-layered {
+  position: relative;
+  height: 540px;
+  padding: 0;
+  background-color: #62574f;
+  border: none;
+  border-radius: 8px;
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: rgba(38, 31, 28, 0.18);
+  border-radius: 8px;
+}
+
+.hero-copy {
+  float: left;
+  width: 46%;
+  padding: 18px 24px 18px 0;
+  box-sizing: border-box;
+}
+
+.hero-copy h2 {
+  font-size: 3.3rem;
+  text-align: left;
+}
+
+.hero-copy-overlay {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  width: 72%;
+  max-width: 760px;
+  padding: 28px 32px;
+  background-color: rgba(247, 245, 242, 0.94);
+  border-radius: 18px;
+  text-align: center;
+  box-sizing: border-box;
+  transform: translate(-50%, -50%);
+}
+
+.hero-copy-overlay h2 {
+  text-align: center;
+}
+
+.hero-copy-overlay p {
+  text-align: center;
+}
+
+.hero-copy p {
+  font-size: 1.2rem;
+}
+
+.hero-image-wrap {
+  position: relative;
+  float: right;
+  width: 50%;
+  margin: 0;
+  border: 8px solid #f7f5f2;
+  box-sizing: border-box;
+}
+
+.hero-image-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.button-link {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 20px;
+  background-color: #51443e;
+  color: #fffdfb !important;
+  border: 1px solid #51443e;
+  border-radius: 28px;
+  font-family: Arial, sans-serif;
+  font-size: 0.86rem;
+  letter-spacing: 0.11em;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.button-link:hover {
+  background-color: #9b6870;
+  border-color: #9b6870;
+  text-decoration: none;
+}
+
+.story-preview {
+  min-height: 360px;
+  margin: 34px 0;
+  padding: 26px;
+  background-color: #fffdfb;
+  border: 1px solid #e4ddd7;
+  overflow: auto;
+}
+
+.story-preview img {
+  float: left;
+  width: 34%;
+  height: auto;
+  margin: 0 26px 16px 0;
+  border: 6px solid #eee8e2;
+}
+
+.story-preview img.studio-image {
+  display: block;
+  float: none;
+  width: 100%;
+  max-width: 760px;
+  margin: 24px auto;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.product-grid {
+  overflow: hidden;
+  margin: 24px -10px;
+}
+
+.product-card {
+  position: relative;
+  float: left;
+  width: 29.3%;
+  margin: 2%;
+  padding: 16px;
+  background-color: #fffdfb;
+  border: 1px solid #e4ddd7;
+  box-sizing: border-box;
+}
+
+.product-card img {
+  display: block;
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border: 1px solid #eee8e2;
+}
+
+.product-card h3 {
+  color: #453d38;
+  font-size: 1.35rem;
+  font-weight: normal;
+  text-align: center;
+}
+
+.product-card > p:not(.price) {
+  text-align: center;
+}
+
+.price {
+  margin: 8px 0 0;
+  color: #765a50;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.product-detail {
+  overflow: auto;
+  margin: 24px 0;
+  padding: 26px;
+  background-color: #fffdfb;
+  border: 1px solid #e4ddd7;
+}
+
+.product-detail img {
+  float: left;
+  width: 42%;
+  height: auto;
+  margin: 0 26px 16px 0;
+  border: 7px solid #eee8e2;
+}
+
+.note {
+  padding: 14px 18px;
+  background-color: #eee8e2;
+  border-left: 4px solid #b78188;
+}
+
+.project-links {
+  margin-top: 34px;
+  padding: 24px;
+  background-color: #fffdfb;
+  border: 1px solid #e4ddd7;
+  text-align: center;
+}
+
+.project-links .button-link { margin: 6px; }
+
+.page-footer {
+  margin-top: 34px;
+  padding: 24px;
+  background-color: #51443e;
+  color: #fffdfb;
+  text-align: center;
+}
+
+.page-footer a:link,
+.page-footer a:visited {
+  color: #fffdfb;
+}
+
+@media (max-width: 760px) {
+  .product-card {
+    width: 46%;
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    padding-top: 160px;
+  }
+
+  .site-title {
+    font-size: 2.25rem;
+  }
+
+  .site-nav li {
+    margin: 0 8px;
+  }
+
+  main {
+    padding: 22px 15px;
+  }
+
+  .hero {
+    padding: 18px;
+  }
+
+  .hero-layered {
+    height: 560px;
+    padding: 0;
+  }
+
+  .hero-copy,
+  .hero-image-wrap {
+    float: none;
+    width: 100%;
+  }
+
+  .hero-copy {
+    padding: 0;
+  }
+
+  .hero-copy h2 {
+    font-size: 2.2rem;
+  }
+
+  .hero-copy-overlay h2 {
+    font-size: 2.2rem;
+  }
+
+  .hero-copy-overlay {
+    right: 18px;
+    top: 50%;
+    left: 18px;
+    width: auto;
+    padding: 20px;
+    transform: translateY(-50%);
+  }
+
+  .product-card {
+    float: none;
+    width: 100%;
+    margin: 16px 0;
+  }
+
+  .product-card img {
+    height: auto;
+    max-height: 520px;
+  }
+
+  .story-preview img,
+  .product-detail img {
+    float: none;
+    width: 100%;
+    margin: 0 0 18px;
+    box-sizing: border-box;
+  }
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fabric Project Planner | Stitched by Ava</title>
+  <style>
+    :root { --ink:#263d35; --muted:#63756d; --paper:#f1f4ef; --card:#fffdf8; --accent:#8b4e5b; --green:#dce8dc; --line:#d0d9d0; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 "Trebuchet MS",Arial,sans-serif; }
+    a { color:var(--accent); }
+    header { padding:2.5rem 1rem; background:var(--green); text-align:center; }
+    header p { max-width:620px; margin:0.5rem auto; color:var(--muted); }
+    h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:400; }
+    h1 { margin:0.2rem; font-size:clamp(2.4rem,6vw,4.5rem); line-height:1.1; }
+    nav { display:flex; justify-content:center; flex-wrap:wrap; gap:1rem; margin-top:1.3rem; }
+    nav a { color:var(--ink); font-size:.9rem; font-weight:700; text-decoration:none; }
+    main { width:min(100% - 2rem,960px); margin:2rem auto; }
+    .planner { display:grid; grid-template-columns:.85fr 1.15fr; gap:1.25rem; }
+    .panel { padding:clamp(1.2rem,4vw,2rem); background:var(--card); border:1px solid var(--line); border-radius:1rem; box-shadow:0 10px 30px rgba(38,61,53,.06); }
+    .eyebrow { color:var(--accent); font-size:.75rem; font-weight:700; letter-spacing:.14em; }
+    label { display:block; margin:1rem 0 .3rem; font-weight:700; }
+    input,select { width:100%; padding:.8rem; border:1px solid #9caea2; border-radius:.5rem; background:white; color:var(--ink); font:inherit; }
+    .measurements { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; }
+    button { width:100%; margin-top:1.25rem; padding:.9rem 1rem; background:var(--accent); border:0; border-radius:999px; color:white; font:inherit; font-weight:700; cursor:pointer; }
+    button:hover,button:focus-visible { background:#603640; }
+    .result { min-height:100%; display:flex; flex-direction:column; }
+    .result h2 { margin:.2rem 0 .7rem; color:var(--ink); font-size:2rem; }
+    .result-card { margin-top:.75rem; padding:1rem; background:#edf3ed; border-radius:.7rem; }
+    .result-card h3 { margin:.1rem 0; }
+    .result-meta { color:var(--muted); font-size:.92rem; }
+    .result ul { padding-left:1.2rem; }
+    .note { margin-top:auto; padding-top:1rem; color:var(--muted); font-size:.88rem; }
+    .error { color:#8a2635; font-weight:700; }
+    footer { padding:1.5rem; color:var(--muted); text-align:center; }
+    @media(max-width:720px) { .planner { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">A LITTLE TOOL FOR THE SCRAPS YOU HAVE</p>
+    <h1>Fabric Project Planner</h1>
+    <p>Share the rough dimensions of your fabric and the time you have. The planner will suggest a small reuse project to explore.</p>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="scratch.html">Second Stitch Studio</a>
+      <a href="resume.html">Résumé</a>
+      <a href="shop.html">Shop</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="planner">
+      <section class="panel" aria-labelledby="form-title">
+        <p class="eyebrow">YOUR MATERIAL</p>
+        <h2 id="form-title">What are you working with?</h2>
+        <form id="planner-form">
+          <div class="measurements">
+            <div><label for="fabric-width">Width (inches)</label><input id="fabric-width" type="number" min="1" max="120" value="12" required></div>
+            <div><label for="fabric-height">Height (inches)</label><input id="fabric-height" type="number" min="1" max="120" value="12" required></div>
+          </div>
+          <label for="available-time">Time you have</label>
+          <select id="available-time">
+            <option value="30">About 30 minutes</option>
+            <option value="90" selected>About 1–2 hours</option>
+            <option value="240">A few hours</option>
+          </select>
+          <label for="fabric-type">Fabric type</label>
+          <select id="fabric-type">
+            <option value="woven">Woven cotton or quilt</option>
+            <option value="knit">Knit or sweatshirt fabric</option>
+            <option value="mixed">A mix of different scraps</option>
+          </select>
+          <button type="submit">Find a project idea</button>
+        </form>
+      </section>
+
+      <section class="panel result" aria-live="polite" aria-labelledby="result-title">
+        <p class="eyebrow">YOUR NEXT STITCH</p>
+        <h2 id="result-title">A patchwork pocket</h2>
+        <div id="result-content">
+          <p>Start with your fabric pile and make a one-of-a-kind pocket, patch, or small panel to add to a garment or bag.</p>
+          <div class="result-card">
+            <h3>Why it fits</h3>
+            <p id="fit-reason">A 12 × 12 inch piece gives you room to plan a small patchwork detail, with time for careful cutting and stitching.</p>
+            <p class="result-meta" id="project-meta">Estimated time: about 1–2 hours · Fabric area: 144 square inches</p>
+          </div>
+          <h3>Try these steps</h3>
+          <ul id="steps-list"><li>Sketch a shape on paper and leave room around the edges.</li><li>Arrange the fabric pieces before sewing.</li><li>Use a test seam on a leftover piece first.</li></ul>
+        </div>
+        <p class="note">These are starting ideas, not pattern measurements. Check your fabric for holes or weak seams, and test the fit before cutting a treasured textile.</p>
+      </section>
+    </div>
+  </main>
+  <footer>Stitched by Ava · <a href="scratch.html">Explore the Second Stitch Studio</a></footer>
+
+  <script>
+    const form = document.querySelector("#planner-form");
+    const title = document.querySelector("#result-title");
+    const reason = document.querySelector("#fit-reason");
+    const meta = document.querySelector("#project-meta");
+    const steps = document.querySelector("#steps-list");
+    const plans = [
+      { name:"Fabric bookmark set", area:35, time:30, kinds:["woven","mixed"], reason:"Small rectangles are a good way to use narrow leftovers while practicing straight seams.", steps:["Cut two rectangles of similar size.","Place right sides together and sew around the edge, leaving a small opening.","Turn the piece right-side out, press carefully, and close the opening."] },
+      { name:"Patchwork pocket or applique", area:80, time:90, kinds:["woven","knit","mixed"], reason:"This size can support a small garment detail, and smaller pieces can be arranged into a patchwork panel.", steps:["Sketch a shape on paper and leave room around the edges.","Arrange the fabric pieces before sewing.","Use a test seam on a leftover piece first."] },
+      { name:"Quilted table mat", area:180, time:90, kinds:["woven","mixed"], reason:"A larger woven piece can become a useful mat; scraps can add a contrasting border.", steps:["Choose a front, backing, and a thin layer for the middle.","Baste the layers, then stitch simple lines to hold them together.","Finish the outside edge with binding or a folded hem."] },
+      { name:"Small zip pouch", area:150, time:240, kinds:["woven","mixed"], reason:"You have enough material and time to plan a lined pouch with a simple closure.", steps:["Cut two outer pieces and two lining pieces.","Sew the zipper between the outer fabric and lining.","Join the sides, then turn the pouch right-side out."] },
+      { name:"Sweatshirt patch", area:45, time:30, kinds:["knit","mixed"], reason:"A small appliqué can refresh a sweatshirt without needing a large amount of fabric.", steps:["Draw a simple shape and cut it from a stable scrap.","Pin or baste it in place so it does not stretch.","Stitch around the edge with a stretch-friendly stitch."] },
+      { name:"Quilted tote panel", area:300, time:240, kinds:["woven","mixed"], reason:"Larger quilted pieces can provide sturdy panels for a practical tote bag.", steps:["Check that the quilted fabric is strong enough for a bag.","Cut two matching panels and plan the handle placement.","Reinforce the handles and seams before adding weight."] }
+    ];
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const width = Number(document.querySelector("#fabric-width").value);
+      const height = Number(document.querySelector("#fabric-height").value);
+      const minutes = Number(document.querySelector("#available-time").value);
+      const kind = document.querySelector("#fabric-type").value;
+      const area = width * height;
+      const candidates = plans.filter((plan) => plan.area <= area && plan.time <= minutes && plan.kinds.includes(kind));
+      const plan = candidates[candidates.length - 1] || plans.find((item) => item.area <= area && item.kinds.includes(kind)) || plans[0];
+      title.textContent = plan.name;
+      reason.textContent = area < plan.area ? `Your ${width} × ${height} inch piece is a little smaller than this idea needs. Consider joining small pieces first, then use this plan as inspiration.` : plan.reason;
+      const timeText = plan.time <= 30 ? "about 30 minutes" : plan.time <= 90 ? "about 1–2 hours" : "a few hours";
+      meta.textContent = `Estimated time: ${timeText} · Fabric area: ${area} square inches`;
+      steps.replaceChildren(...plan.steps.map((step) => { const item = document.createElement("li"); item.textContent = step; return item; }));
+    });
+  </script>
+</body>
+</html>
